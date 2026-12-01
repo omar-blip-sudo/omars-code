@@ -1,0 +1,6 @@
+{
+  "name": "LoopStreak",
+  "description": "Mobile recycling scanner that identifies plastic, paper, or other items and powers a daily collection streak leaderboard.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
